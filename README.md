@@ -176,8 +176,8 @@ Live products I've built and run — here's what each one does:
 **⚡ Recently on GitHub**
 
 <!--START_SECTION:activity-->
-1. 🎉 Merged PR [#20447](https://github.com/runelite/plugin-hub/pull/20447) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
-2. 💪 Opened PR [#20447](https://github.com/runelite/plugin-hub/pull/20447) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
+1. 🎉 Merged PR [#22161](https://github.com/runelite/plugin-hub/pull/22161) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
+2. 💪 Opened PR [#22161](https://github.com/runelite/plugin-hub/pull/22161) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
 3. 🎉 Merged PR [#20325](https://github.com/runelite/plugin-hub/pull/20325) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
 4. 💪 Opened PR [#20325](https://github.com/runelite/plugin-hub/pull/20325) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
 5. 🎉 Merged PR [#20292](https://github.com/runelite/plugin-hub/pull/20292) in [runelite/plugin-hub](https://github.com/runelite/plugin-hub)
